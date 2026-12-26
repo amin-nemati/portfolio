@@ -10,7 +10,7 @@ export const socialProfiles = [
   { name: 'Behance', href: 'https://www.behance.net/amin_nemati' },
   { name: 'Figma', href: 'https://www.figma.com/@amin_nemati' },
 ];
-export const resume = 'https://drive.google.com/file/d/1_I3w5Ly9wECDn4ydS7ZCjrcepGnlpK6K/view';
+export const resume = 'https://drive.google.com/file/d/1I7mnsFFFi_iElPofA7nCjdtR3mYR5V_m/view';
 export const intro = 'I’m Amin Nemati, a Product Designer based in Mashhad, Iran. I design enterprise and consumer apps, dashboards, and design systems, working closely with engineers.';
 export const bio = [
 'I am Amin Nemati, a product designer with four years of experience in B2B and B2C products, including mobile apps and dashboards.',
